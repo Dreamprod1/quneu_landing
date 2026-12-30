@@ -23,12 +23,8 @@ module.exports = {
         ],
         web: [
           {
-            name: `Noto Sans`,
-            file: `https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;600;700&display=swap`,
-          },
-          {
-            name: `Anta`,
-            file: `https://fonts.googleapis.com/css2?family=Anta&display=swap`,
+            name: `Inter`,
+            file: `https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap`,
           },
         ],
       },
